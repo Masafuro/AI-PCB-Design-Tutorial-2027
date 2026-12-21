@@ -30,6 +30,7 @@ SPDX-License-Identifier: CC-BY-4.0
 | [`docs/reference/`](docs/reference/pcb_typography_rules.md) | PCB typography rules and JLCPCB order-number / mark reference reports |
 | [`library/reducer_pad/`](library/reducer_pad/README.md) | Shared custom pad library for EasyEDA Pro (`.elibz`, specs, and verification scripts) |
 | [`LICENSE.md`](LICENSE.md) | Tri-License policy (`CERN-OHL-P-v2` / `MIT` / `CC-BY-4.0`) and full texts in [`LICENSES/`](LICENSES/) |
+| `SANDBOX/` | Local development workspace (gitignored — all active development happens here) |
 
 ---
 
